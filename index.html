@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Drawing Application</title>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.6.0/lib/p5.js"></script>
+  </head>
+
+  <body>
+    <div class="controls">
+      <label for="colorPicker">Color:</label>
+      <input type="color" id="colorPicker" />
+
+      <label for="brushSize">Brush Size:</label>
+      <input type="range" id="brushSize" min="1" max="100" value="5" />
+      <span id="brushSizeValue">5</span>
+
+      <label for="fileName">File Name:</label>
+      <input type="text" id="fileName" placeholder="myDrawing" />
+
+      <button id="eraser-btn" onclick="toggleEraser()">
+        <img src="icons/eraser.svg" width="20" />
+      </button>
+      <button id="save-btn" onclick="saveDrawing()">
+        <img src="icons/save.svg" width="20" />
+      </button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
